@@ -1,5 +1,6 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
-<title>Imran Ahmed's Office</title>
+<!doctype html><html lang="en"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><title>Imran Ahmed | DevOps Engineer &amp; Cyber Security</title>
+<meta name="description" content="Explore Imran Ahmed’s DevOps projects, cloud infrastructure experience and MSc research on ransomware detection in a 3D office or a text portfolio.">
+<link rel="canonical" href="https://imran-ahmed.vercel.app/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
@@ -157,7 +158,8 @@ body.no-webgl .topbar,body.no-webgl .intro,body.no-webgl .dock,body.no-webgl #sc
   *,*::before,*::after{transition:none!important;animation:none!important}
 }
 </style>
-
+</head><body>
+<noscript><style>body>*:not(noscript){display:none!important}</style>Enable JavaScript for the interactive portfolio or <a href="https://github.com/ahmedimran35">visit Imran Ahmed on GitHub</a>.</noscript>
 <canvas id="scene" aria-label="Interactive 3D office with a walking avatar. Use the room buttons at the bottom to visit each part of the portfolio."></canvas>
 <div id="loader"><p>Opening the office</p></div>
 
@@ -267,8 +269,8 @@ const PROJECTS = [
    band:"#f29e2e", pin:"#d9483b"}
 ];
 const EDUCATION = [
-  {years:"2024 — Present", level:"Postgraduate", title:"MSc Cyber Security", org:"University of Hertfordshire",
-   d:"Advanced study in cybersecurity, threat analysis, and secure system design. Researching cutting-edge security technologies and risk management frameworks."},
+  {years:"2024 – 2026", level:"Postgraduate", title:"MSc Cyber Security with Advanced Research", org:"University of Hertfordshire",
+   d:"Awarded with Commendation in October 2026. My project compared machine learning models for ransomware detection using behavioural and structural scores."},
   {years:"2017 — 2021", level:"Undergraduate", title:"BSc Computer Science & Engineering", org:"American International University Bangladesh",
    d:"Comprehensive study of computer science fundamentals, algorithms, data structures, software engineering, and network security."},
   {years:"2014 — 2016", level:"Higher Secondary", title:"HSC — Science", org:"Milestone College",
@@ -285,7 +287,7 @@ const EXPERIENCE = [
 
 const HTML = {
   about: `
-    <p class="lede">I'm a DevOps Engineer currently pursuing an MSc in Cybersecurity at the University of Hertfordshire, where I'm honing my expertise in cutting-edge security and cloud technologies.</p>
+    <p class="lede">I'm a London-based DevOps engineer. I automate cloud infrastructure and build deployment pipelines. I earned an MSc in Cyber Security with Advanced Research at the University of Hertfordshire, where I studied ransomware detection.</p>
     <p>Passionate about automating software delivery and optimizing operational workflows, I specialize in designing CI/CD pipelines, implementing Infrastructure as Code, and leveraging tools like Docker, Kubernetes, and cloud platforms such as AWS, Azure, and GCP.</p>
     <p>My focus is on delivering scalable, secure, and efficient solutions that drive innovation and operational excellence.</p>
     <dl class="facts">
@@ -648,7 +650,7 @@ const TERM=[
   [["imran@london:~$ ","#ffb547"],["cat profile.yml","#e2e7ef"]],
   [["role:   ","#7cbcff"],["DevOps & Cyber Security","#c3cad8"]],
   [["city:   ","#7cbcff"],["London, UK","#c3cad8"]],
-  [["study:  ","#7cbcff"],["MSc Cyber Security","#c3cad8"]],
+  [["degree: ","#7cbcff"],["MSc Cyber Security","#c3cad8"]],
   [["status: ","#7cbcff"],["open_to_work","#3fdc84"]],
   [["imran@london:~$ ","#ffb547"]]
 ];
@@ -914,6 +916,7 @@ function update(dt){
   if(Math.abs(off.x)>0.5||Math.abs(off.y)>0.5) camera.setViewOffset(innerWidth,innerHeight,off.x,off.y,innerWidth,innerHeight); else camera.clearViewOffset();
 }
 function frame(now){
+  if(!first && !$("flat").hidden){ last=now; requestAnimationFrame(frame); return; }
   const dt=Math.min((now-last)/1000,0.05); last=now; tAll+=dt;
   update(dt); animateAvatar(dt,tAll);
 
