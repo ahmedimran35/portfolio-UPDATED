@@ -37,6 +37,8 @@ details{padding:0}summary{padding:18px 34px 18px 0;position:relative;list-style:
 @media(max-width:370px){.top{font-size:10px}header p{letter-spacing:0}header svg{width:610px}main small:after{width:42px}}
 @media(min-width:800px){.top{padding:14px 0}h1{font-size:clamp(88px,12vh,128px);margin:0 0 7px}header p{margin-bottom:4px}header svg{width:clamp(780px,114vh,1060px)}article:first-of-type{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;column-gap:30px}article[hidden]{display:none}article:first-of-type h2{font-size:clamp(36px,4vw,47px);grid-row:1/3}article:first-of-type p{margin:24px 0 10px}article:first-of-type a{align-self:start}article svg{float:right;width:42%;margin:0 0 0 25px}.row{display:flow-root}article:last-of-type .row{display:grid;grid-template-columns:37% 1fr;gap:20px;padding:20px 0}.row p{margin:4px 0 10px}}
 @media(prefers-reduced-motion:reduce){article{animation:none}}
+@keyframes exchange{to{stroke-dashoffset:-84}}
+header:not(.paused)~main .pulse{animation:exchange 2.4s linear infinite}
 </style><noscript><style>article[hidden]{display:block!important}nav,#next,#pause{display:none}header *{animation:none!important}#train{transform:translate(20px,230px)}</style></noscript><header><div class="top"><span>✦ THE LONDON LINE</span><button aria-label="Pause motion" id="pause">Ⅱ</button><a href="https://drive.google.com/file/d/1zifULmdT_ZkYhC4nnDXv3xfiZRmRjyk0/view?usp=drive_link">Résumé →</a></div>
 <h1>Imran <i>Ahmed</i></h1><p>DevOps Engineer &nbsp; / &nbsp; Cyber Security</p>
 <svg aria-hidden="true" viewBox="0 0 1000 390" xmlns="http://www.w3.org/2000/svg">
@@ -88,7 +90,23 @@ details{padding:0}summary{padding:18px 34px 18px 0;position:relative;list-style:
 <details><summary><span class="num">04</span><strong>HELM</strong><em>One workspace for multiple models</em></summary><p>A self-hosted TypeScript workspace that brings model access, visual workflows, approvals and spending limits together.<br><a href="https://github.com/ahmedimran35/HELM">View HELM on GitHub →</a></p></details>
 </article>
 <article hidden><h2>Publications &amp; research</h2>
-<div class="row"><p style="color:#953f2e;font:bold 13px/1.5 monospace">FIRST AUTHOR · ICONIP 2026 · SPRINGER</p>
+<div class="row"><svg id="vfl" viewBox="0 0 640 365" role="img" aria-label="Vertical federated learning. Two sites keep different features for the same people locally and send intermediate representations to a shared model.">
+<defs>
+<g id="local" fill="#fff2d5" stroke="currentColor" stroke-width="3">
+<path d="M-59 0v79a59 17 0 0 0 118 0V0Z"/><ellipse rx="59" ry="17"/><path fill="none" d="M-59 26a59 17 0 0 0 118 0M-59 52a59 17 0 0 0 118 0"/>
+<path stroke="#b34323" stroke-width="7" stroke-linecap="round" d="M-42 24h1m-1 26h1m-1 26h1"/>
+<path d="M-10 0v-7a10 10 0 0 1 20 0V0"/><rect x="-16" y="-2" width="32" height="18" rx="4" fill="#24213b"/></g>
+<g id="flow" fill="none">
+<path stroke="currentColor" opacity=".8" stroke-width="1.6" d="M102 209C102 60 204 210 252 74M102 209C102 68 204 200 252 78M102 209C102 76 204 190 252 82M102 209C102 84 204 180 252 86M102 209C102 92 204 170 252 90M102 209C102 100 204 160 252 94M102 209C102 108 204 150 252 98M102 209C102 116 204 140 252 102M102 209C102 124 204 130 252 106M102 209C102 132 204 120 252 110M102 209C102 140 204 110 252 114M102 209C102 148 204 100 252 118M102 209C102 156 204 90 252 122M102 209C102 164 204 80 252 126M102 209C102 172 204 70 252 130M102 209C102 180 204 60 252 134M102 209C102 188 204 50 252 138"/>
+<path class="pulse" stroke="#c44524" stroke-width="5" stroke-linecap="round" stroke-dasharray="3 39" d="M102 209C102 124 204 130 252 106"/></g>
+<g id="nodes"><circle cy="-32" r="9"/><circle r="9"/><circle cy="32" r="9"/></g></defs>
+<path d="M0 0H640V365H0Z" fill="url(#dot)" opacity=".48"/>
+<use href="#flow"/><use href="#flow" transform="translate(640) scale(-1 1)"/>
+<use href="#local" x="102" y="209"/><use href="#local" x="538" y="209"/>
+<g stroke="currentColor" stroke-width="2" fill="#fff2d5" transform="translate(320 106)">
+<path d="M-65-32 0 32 65-32M-65 32 0-32 65 32M-65 0H65M-65-32 0 0 65-32M-65 32 0 0 65 32" fill="none"/>
+<use href="#nodes" x="-65"/><use href="#nodes" x="65"/><use href="#nodes" fill="#ed8052"/></g>
+<g text-anchor="middle" fill="currentColor" font-family="monospace" font-size="23"><text x="320" y="34">SHARED MODEL</text><text x="102" y="344">SITE A</text><text x="538" y="344">SITE B</text><text x="320" y="249" font-size="21" fill="#953f2e">Same people<tspan x="320" dy="29">Different features</tspan></text></g></svg><p style="color:#953f2e;font:bold 13px/1.5 monospace">FIRST AUTHOR · ICONIP 2026 · SPRINGER</p>
 <h3>U-VFL: A Unified Framework for Secure Vertical Federated Learning with Adaptive Privacy and Verifiable Computation</h3>
 <p>How can organisations train a model together while keeping their data private? We tested three safeguards on a heart disease dataset. Differential privacy reduced label leakage without a measurable drop in accuracy. Selective encryption reduced communication costs for larger gradients.</p>
 <p><i>Neural Information Processing</i> · CCIS 3200 · pp. 261–275<br>First published online 26 November 2026</p>
